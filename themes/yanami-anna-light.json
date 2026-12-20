@@ -1,0 +1,57 @@
+{
+  "id": "yanami-anna-light",
+  "label": "八奈见杏菜",
+  "mode": "light",
+  "seeds": {
+    "background": "#f5faff",
+    "foreground": "#1f2e47",
+    "primary": "#235399",
+    "primaryForeground": "#ffffff",
+    "codeForeground": "#1d4f91",
+    "sidebar": "#ebf4ff",
+    "card": "#ffffff",
+    "homeGlow": "#65acea33",
+    "border": "#2a4a7d1f",
+    "cardBorder": "#65acea55",
+    "link": "#1864ba",
+    "success": "#1c7456",
+    "warning": "#936200",
+    "error": "#bd3b4c",
+    "sidebarStrong": "#e0eeff",
+    "cardStrong": "#ffffff",
+    "borderStrong": "#2a4a7d40",
+    "cardBorderStrong": "#2a4a7d5c"
+  },
+  "syntax": {
+    "comment": "#5d728f",
+    "punctuation": "#4d617d",
+    "property": "#1b5d99",
+    "deleted": "#bd3b4c",
+    "inserted": "#1c7456",
+    "tag": "#235399",
+    "constant": "#8c5300",
+    "number": "#a85600",
+    "string": "#176f62",
+    "attrName": "#1f6699",
+    "builtin": "#2a4a7d",
+    "operator": "#3b5272",
+    "variable": "#1f2e47",
+    "attrValue": "#176f62",
+    "keyword": "#1e4fa3",
+    "function": "#1065a3",
+    "className": "#76468f",
+    "regex": "#a34357"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/home.webp",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/chat.webp",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}
