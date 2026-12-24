@@ -1,8 +1,8 @@
 {
   "name": "yanami-anna-theme",
   "displayName": "八奈见杏菜",
-  "version": "1.0.0",
-  "description": "《败犬女主太多了！》八奈见杏菜主题：清爽苏打蓝浅色配色，搭配 1080p / 12fps 连续补间小剧场动态壁纸（石蕗高中天台与文艺部窗边 · 杏菜、温水与小海獭）。",
+  "version": "1.0.1",
+  "description": "《败犬女主太多了！》八奈见杏菜主题：清爽苏打蓝浅色配色，搭配 1080p 小剧场动态壁纸（石蕗高中天台与文艺部窗边 · 杏菜、温水与小海獭），对话壁纸采用全独立不透明关键帧编码避免流式对话闪白。",
   "author": {
     "name": "hjd-hitsz",
     "url": "https://github.com/hjd-hitsz"
